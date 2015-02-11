@@ -21,6 +21,8 @@ Included below are additional details about the project, such as requirements an
 
 ### Reference Links
 
+[Arduino Homepage](http://www.arduino.cc/)
+
 [Serial Communication Protocol](https://learn.sparkfun.com/tutorials/serial-communication)
 
 [Example Project Using a Basic Temperature Sensor](https://learn.adafruit.com/tmp36-temperature-sensor/using-a-temp-sensor)
