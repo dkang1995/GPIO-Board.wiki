@@ -1,6 +1,6 @@
 # GPIO Board
 
-This is the wiki for the GPIO Board project under USC AUV's Electrical Team.
+This is the wiki for the GPIO (General-Purpose Input/Output) Board project under USC AUV's Electrical Team.
 
 ## Overview
 
