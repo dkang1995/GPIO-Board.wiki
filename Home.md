@@ -25,6 +25,6 @@ Included below are additional details about the project, such as requirements an
 
 [Serial Communication Protocol](https://learn.sparkfun.com/tutorials/serial-communication)
 
-[Example Project Using a Basic Temperature Sensor](https://learn.adafruit.com/tmp36-temperature-sensor/using-a-temp-sensor)
-
 [Example Project Using a Basic Pressure Sensor](http://playground.arduino.cc/Main/SPX3058D#spx3058d)
+
+[Example Project Using a Basic Temperature Sensor](https://learn.adafruit.com/tmp36-temperature-sensor/using-a-temp-sensor)
