@@ -34,7 +34,27 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 
 I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out, both temperature and pressure:
 
-
+{|
+! Item
+! Amount
+! Cost
+|-
+|Orange
+|10
+|7.00
+|-
+|Bread
+|4
+|3.00
+|-
+|Butter
+|1
+|5.00
+|-
+!Total
+|
+|15.00
+|}
 
 ## Reference Links
 
