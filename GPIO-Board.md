@@ -40,8 +40,8 @@ Temperature sensor:
 
 | [DS18B20+T&RCT-ND](http://www.digikey.com/product-detail/en/DS18B20%2BT%26R/DS18B20%2BT%26RCT-ND/3478852) |
 | :-----: | :------------: |
-| **Voltage Supply** | 3 V ~ 5.5 V |    
-| **Operating Temperature** | -67 F ~ 257 F |
+| **Voltage Supply:** 3 V ~ 5.5 V |    
+| **Operating Temperature:** -67 F ~ 257 F |
 
 Pressure Sensor: 
 
