@@ -23,6 +23,12 @@ I'm using the standard Arduino board design as my backbone and working on implem
 
 I'm working off of the Arduino Uno design to simplify things for the moment, but because the focus is on GPIO, I'll probably work off of something with a lot more GPIO pins in the near future, like a Mega 2560.
 
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
 # Reference Links
 
 [Arduino Homepage](http://www.arduino.cc/)
