@@ -15,11 +15,13 @@ Included below are additional details about the project.
 3. The board will run on an Arduino board with ATmega microcontroller.
 4. The board will support up to three temperature sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub.
 5. The board will support up to four pressure sensors (but only one, maybe two necessary). At least one sensor must be placed around the exterior of the sub. The sensor(s) must also withstand 2x pressure at a depth of 40 feet, and raw data from the sensor should be converted to yield an estimation of sub depth.
+
 dog | bird | cat
 ----|------|----
 foo | foo  | foo
 bar | bar  | bar
 baz | baz  | baz
+
 6. The board will have a good number of extra analog and digital pins that are also easy to access for connection to additional instruments should the need arise.
 
 ### Progress
