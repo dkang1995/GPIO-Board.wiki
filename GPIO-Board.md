@@ -37,6 +37,7 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out, both temperature and pressure:
 
 Temperature sensor: 
+
 | | [DS18B20+T&RCT-ND](http://www.digikey.com/product-detail/en/DS18B20%2BT%26R/DS18B20%2BT%26RCT-ND/3478852) |
 | :-----: | :------------: |
 | **Voltage Supply** | 3 V ~ 5.5 V   |    
