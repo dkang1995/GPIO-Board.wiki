@@ -23,7 +23,7 @@ As mentioned above, the sensors should be able to withstand 2x pressure at a dep
 | :-------------: | :---------: | :---------: |
 | **kilopascals** | 223.877 kPa | 447.754 kPa |
 | **atmospheres** | 2.20949 atm | 4.41898 atm |
-| **lbs/sq.inch pow(5, 2)** | 32.4706 psi | 64.9412 psi |
+| **lbs/sq inch** | 32.4706 psi | 64.9412 psi |
 
 ### Progress
 
