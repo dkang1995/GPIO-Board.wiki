@@ -43,7 +43,7 @@ _Temperature sensor:_
 | **Voltage Supply:** 3 V ~ 5.5 V |    
 | **Operating Temperature:** -67 F ~ 257 F |
 
-_Pressure Sensor: _
+_Pressure Sensor:_
 
 |  |
 | :-----: |
