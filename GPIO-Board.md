@@ -19,7 +19,7 @@ Included below are additional details about the project.
 
 As mentioned above in #5, the pressure sensors should be able to withstand twice the pressure at a depth of 40 feet. That would be:
 
-|                   | 1x Pressure | 2x Pressure |
+|     *@ 40 ft*     | 1x Pressure | 2x Pressure |
 | :---------------: | :---------: | :---------: |
 |  **kilopascals**  | 223.877 kPa | 447.754 kPa |
 |  **atmospheres**  | 2.20949 atm | 4.41898 atm |
