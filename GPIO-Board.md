@@ -24,6 +24,7 @@ As mentioned above in #5, the pressure sensors should be able to withstand twice
 |  **kilopascals**  | 223.877 kPa | 447.754 kPa |
 |  **atmospheres**  | 2.20949 atm | 4.41898 atm |
 | **lbs / sq inch** | 32.4706 psi | 64.9412 psi |
+|     **bars**      |2238.77 mbar |4477.54 mbar |
 
 ### Progress
 
@@ -35,7 +36,17 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 
 I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out, both temperature and pressure:
 
+Temperature sensor: 
+| | [DS18B20+T&RCT-ND](http://www.digikey.com/product-detail/en/DS18B20%2BT%26R/DS18B20%2BT%26RCT-ND/3478852) |
+| :-----: | :------------: |
+| **Voltage Supply** | 3 V ~ 5.5 V   |    
+| **Operating Temperature**| -67 F ~ 257 F  
 
+Pressure Sensor: 
+
+| Voltage Supply | Sensing Pressure |
+| :------------: | :--------------: |
+|  |  |
 
 ## Reference Links
 
