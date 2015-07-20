@@ -34,7 +34,7 @@ I'm working off of the [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoard
 
 ### Parts
 
-I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out, both temperature and pressure:
+I ran into some trouble with the last sensors I picked out from DigiKey because it turned out they could only be ordered in bulk. These are the new sensors that I picked out:
 
 _Temperature sensor:_
 
@@ -45,10 +45,10 @@ _Temperature sensor:_
 
 _Pressure Sensor:_
 
-|  |
+| idk yet, the ones i looked at so far are too expensive |
 | :-----: |
-| **Voltage Supply:**  |    
-| **Operating Pressure:**  |
+| **Voltage Supply:** ? |    
+| **Operating Pressure:** ? |
 
 ## Reference Links
 
