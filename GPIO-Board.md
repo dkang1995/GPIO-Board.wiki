@@ -38,17 +38,17 @@ I ran into some trouble with the last sensors I picked out from DigiKey because 
 
 _Temperature sensor (TO-92 package):_
 
-| [Maxim Integrated DS18B20+T&R](http://www.digikey.com/product-detail/en/DS18B20%2BT%26R/DS18B20%2BT%26RCT-ND/3478852) |
+| [Analog Devices TMP03FT9Z](http://www.digikey.com/product-detail/en/TMP03FT9Z/TMP03FT9Z-ND/1141758) |
 | :-----: |
-| **Voltage Supply:** 3 V ~ 5.5 V |    
-| **Operating Temperature:** -67 F ~ 257 F |
+| **Voltage Supply:** 4.5 V ~ 7.0 V |    
+| **Operating Temperature:** -67 F ~ 302 F |
 
-_Pressure Sensor:_
+_Pressure Sensor: (8-SMD Module, Absolute):_
 
-| idk yet, the ones i looked at so far are too expensive |
+| [Honeywell SSCMANN150PAAA3](http://www.digikey.com/product-detail/en/SSCMANN150PAAA3/SSCMANN150PAAA3-ND/3934971) |
 | :-----: |
-| **Voltage Supply:** ? |    
-| **Operating Pressure:** ? |
+| **Voltage Supply:** 3.0 V ~ 3.6 V |    
+| **Operating Pressure:** 1034.21 kPa |
 
 ## Reference Links
 
