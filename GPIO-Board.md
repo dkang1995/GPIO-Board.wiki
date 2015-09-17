@@ -42,6 +42,7 @@ _Temperature sensor (TO-92 package):_
 | :-----: |
 | **Voltage Supply:** 4.5 V ~ 7.0 V |    
 | **Operating Temperature:** -67 F ~ 302 F |
+| **[Datasheet]**(http://www.analog.com/media/en/technical-documentation/data-sheets/TMP03_04.pdf) |
 
 _Pressure Sensor: (8-SMD Module, Absolute):_
 
@@ -49,6 +50,7 @@ _Pressure Sensor: (8-SMD Module, Absolute):_
 | :-----: |
 | **Voltage Supply:** 3.0 V ~ 3.6 V |    
 | **Operating Pressure:** 1034.21 kPa |
+| **[Datasheet]**(http://sensing.honeywell.com/honeywell-sensing-trustability-ssc-series-standard-accuracy-board-mount-pressure-sensors-50099533-a-en.pdf) |
 
 ## Reference Links
 
